@@ -10,4 +10,4 @@
 
 * [3.iOS端接入指南](https://github.com/xiaoeteam/XiaoeSDK-WebSDK-Demo/wiki/3.iOS%E7%AB%AF%E6%8E%A5%E5%85%A5%E6%8C%87%E5%8D%97)
 
-* [4.版本更新](https://github.com/xiaoeteam/XiaoeSDK-WebSDK-Demo/wiki/4.%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
+* [4.常见问题](https://github.com/xiaoeteam/XiaoeSDK-WebSDK-Demo/wiki/4.%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
